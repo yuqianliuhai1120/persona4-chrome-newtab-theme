@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "黄黒",
+  "version": "1.0.0",
+  "description": "Yellow and black tab strip and toolbar.",
+  "theme": {
+    "colors": {
+      "frame": [255, 225, 0],
+      "frame_inactive": [64, 56, 8],
+      "frame_incognito": [17, 17, 17],
+      "frame_incognito_inactive": [11, 11, 11],
+      "toolbar": [11, 11, 11],
+      "toolbar_button_icon": [255, 225, 0],
+      "tab_text": [255, 225, 0],
+      "tab_background_text": [17, 17, 17],
+      "bookmark_text": [255, 225, 0],
+      "ntp_background": [11, 11, 11],
+      "ntp_text": [255, 225, 0],
+      "ntp_link": [255, 225, 0],
+      "omnibox_background": [255, 255, 255],
+      "omnibox_text": [11, 11, 11],
+      "button_background": [11, 11, 11]
+    },
+    "tints": {
+      "buttons": [0.14, 0.55, 0.55]
+    }
+  }
+}
