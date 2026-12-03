@@ -26,7 +26,7 @@ MIT License。全文见 `LICENSE`。
 
 ## English
 
-This repo has a Persona 4–style yellow-and-black Chrome new tab page and a yellow-and-black toolbar theme.
+A new Persona 4 Revival–style Chrome setup that uses the latest official key art. This repo has a yellow-and-black new tab page and a yellow-and-black toolbar theme.
 
 Do not load the repo root. Open `chrome://extensions`, turn on Developer mode at the top right, click "Load unpacked", and pick one of the folders below.
 
