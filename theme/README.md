@@ -2,6 +2,10 @@
 
 把 Chrome 标签栏和工具栏改成黄黑色。只有颜色，不含背景图。当前版本 1.0.0。
 
+![黄黑主题 / Yellow-and-black theme](../docs/screenshots/theme.png)
+
+*主题在浏览器窗口顶部的效果。 / The theme applied to the top of a browser window.*
+
 [中文](#中文) · [English](#english)
 
 ## 中文

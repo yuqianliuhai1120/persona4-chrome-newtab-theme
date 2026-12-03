@@ -2,6 +2,14 @@
 
 全新的P4R风格chrome，使用最新官图
 
+![Persona 4 风格新标签页 / Persona 4–style new tab](docs/screenshots/newtab.webp)
+
+*newtab/：新标签页。Live 倒计时显示的是自带的示例数据。 / New tab page. The countdown shows bundled sample data.*
+
+![黄黑主题 / Yellow-and-black theme](docs/screenshots/theme.png)
+
+*theme/：黄黑主题，浏览器窗口顶部的效果。 / The theme applied to the top of a browser window.*
+
 [中文](#中文) · [English](#english)
 
 ## 中文

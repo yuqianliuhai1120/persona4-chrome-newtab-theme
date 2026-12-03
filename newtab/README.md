@@ -2,6 +2,10 @@
 
 黄黑风格的 Chrome 新标签页：时钟、搜索、可自己改的常用网站，以及 live 倒计时。当前版本 1.3.2。
 
+![新标签页 / New tab](../docs/screenshots/newtab.webp)
+
+*Live 倒计时显示的是自带的示例数据。 / The countdown shows bundled sample data.*
+
 [中文](#中文) · [English](#english)
 
 ## 中文
