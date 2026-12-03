@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="utf-8">
+  <title>黄黒 新しいタブ · 设置</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main>
+    <h1><span>LIVE</span> 倒计时设置</h1>
+
+    <section>
+      <h2>显示</h2>
+      <label class="row"><input type="checkbox" id="enabled"> 在新标签页显示 live 倒计时</label>
+      <label class="row"><input type="checkbox" id="onlyWon"> 只倒数「已中选」的场次（默认开；关掉会把抽选中、候补也算进来）</label>
+    </section>
+
+    <section>
+      <h2>Notion 自动同步（可选）</h2>
+      <p class="note">不填也能用：会显示插件里自带的示例 lives.json。填了 token 和数据库 ID 就每 30 分钟从你自己的 Notion 读一次，读不到时退回 lives.json。</p>
+      <label class="field">Internal integration token
+        <input type="password" id="token" autocomplete="off" spellcheck="false" placeholder="ntn_… / secret_…">
+      </label>
+      <label class="field">数据库 ID 或链接
+        <input type="text" id="db" spellcheck="false" placeholder="数据库 ID，或 Notion 数据库链接">
+      </label>
+      <p class="note">token 只存在这台电脑的 chrome.storage.local，不会同步到别处。记得在 Notion 数据库右上角 ⋯ →「连接」里把这个 integration 加进去。</p>
+      <div class="actions">
+        <button id="save">保存并同步</button>
+        <button id="clear" class="ghost">清除 token</button>
+      </div>
+      <p id="status" class="status" role="status"></p>
+    </section>
+  </main>
+  <script src="options.js"></script>
+</body>
+</html>

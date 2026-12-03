@@ -1,0 +1,17 @@
+{
+  "source": "bundled sample data — replace this file or sync from your own Notion database",
+  "generated": "sample",
+  "filter": "示例数据，不含个人抽选状态或 Notion 链接",
+  "lives": [
+    {
+      "date": "2027-03-19",
+      "end": "",
+      "time": "",
+      "artist": "PERSONA",
+      "title": "PERSONA SUPER LIVE 2027（示例）",
+      "venue": "神奈川 / 横滨BUNTAI",
+      "status": "已中选",
+      "url": ""
+    }
+  ]
+}

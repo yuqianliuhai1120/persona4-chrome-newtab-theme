@@ -1,0 +1,20 @@
+:root { --red:#ffb000; --black:#0b0b0b; --white:#f6f6f6; --yellow:#ffe100; }
+body { margin:0; background:var(--black); color:var(--white);
+  font: 15px/1.6 "Hiragino Sans","PingFang SC","Noto Sans CJK JP",sans-serif; }
+main { max-width: 40rem; margin: 3rem auto; padding: 0 1.5rem; }
+h1 { font-size: 1.6rem; }
+h1 span { background: var(--yellow); color: var(--black); padding: 0 .4em; margin-right: .3em; }
+section { border: 2px solid var(--white); box-shadow: 6px 6px 0 var(--yellow); border-color: var(--yellow); padding: 1rem 1.25rem; margin: 1.5rem 0; }
+h2 { margin: 0 0 .6rem; font-size: 1.05rem; }
+.row { display: block; margin: .35rem 0; cursor: pointer; }
+.field { display: block; margin: .8rem 0; font-weight: 700; }
+.field input { display: block; width: 100%; box-sizing: border-box; margin-top: .3rem; padding: .55em .7em;
+  background: #000; color: var(--white); border: 2px solid #666; font: inherit; }
+.field input:focus { outline: none; border-color: var(--red); }
+.note { color: #bbb; font-size: .85rem; }
+.actions { display: flex; gap: .6rem; }
+button { background: var(--yellow); color: var(--black); border: 0; padding: .55em 1.2em; font: inherit; font-weight: 700;
+  cursor: pointer;  }
+button.ghost { background: transparent; color: var(--yellow); border: 2px solid var(--yellow); }
+.status { min-height: 1.5em; font-weight: 700; }
+.status.err { color: #ff6b70; }

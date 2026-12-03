@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>新しいタブ</title>
+  <link rel="stylesheet" href="newtab.css">
+</head>
+<body>
+  <div class="bg" aria-hidden="true"></div>
+  <main>
+    <section class="clock-block" aria-live="polite">
+      <h1 class="time" id="time">
+        <span class="h">00</span><span class="colon" aria-hidden="true">:</span><span class="m">00</span>
+      </h1>
+      <p class="date" id="date"></p>
+      <aside id="live" class="live" hidden aria-label="次のライブ">
+        <div class="tv">
+          <a id="live-main" class="tv-screen live-main" target="_blank" rel="noopener">
+            <span class="tv-bar">
+              <span class="live-tag">NEXT LIVE</span>
+              <span class="live-meta" id="live-meta"></span>
+            </span>
+            <span class="tv-body">
+              <span class="live-count" id="live-count"></span>
+              <span class="live-line"><span class="live-artist" id="live-artist"></span><span class="live-title" id="live-title"></span></span>
+            </span>
+          </a>
+          <span class="tv-panel">
+            <span class="tv-ch" aria-hidden="true">CH<b>4</b></span>
+            <span class="tv-grill" aria-hidden="true"></span>
+            <button type="button" id="live-src" class="live-src" title="倒计时设置"></button>
+          </span>
+        </div>
+        <ol id="live-next" class="live-next"></ol>
+      </aside>
+    </section>
+    <div class="dock">
+      <div class="shortcuts-panel">
+        <nav id="shortcuts" class="shortcuts" aria-label="ショートカット" hidden></nav>
+        <div class="shortcuts-bar">
+          <button type="button" id="shortcuts-restore" class="sc-btn ghost" hidden>恢复自动常用</button>
+          <button type="button" id="shortcuts-toggle" class="sc-btn" aria-pressed="false">编辑</button>
+        </div>
+      </div>
+      <form id="search" action="#" method="get" role="search">
+        <input type="search" id="q" name="q" aria-label="検索" maxlength="2048" autofocus>
+        <button type="submit" aria-label="検索">
+          <span class="go" aria-hidden="true"></span>
+        </button>
+      </form>
+    </div>
+  </main>
+  <dialog id="sc-dialog" class="sc-dialog" aria-labelledby="sc-dialog-title">
+    <form id="sc-form">
+      <h2 id="sc-dialog-title">添加网站</h2>
+      <p id="sc-dialog-msg" class="sc-dialog-msg" hidden></p>
+      <label class="sc-field" id="sc-name-wrap">名称
+        <input id="sc-name" name="name" maxlength="40" autocomplete="off" spellcheck="false">
+      </label>
+      <label class="sc-field" id="sc-url-wrap">网址
+        <input id="sc-url" name="url" maxlength="2048" autocomplete="off" spellcheck="false" placeholder="https://">
+      </label>
+      <p id="sc-dialog-error" class="sc-dialog-error" role="alert" hidden></p>
+      <div class="sc-dialog-actions">
+        <button type="button" id="sc-cancel" class="sc-btn ghost">取消</button>
+        <button type="submit" id="sc-ok" class="sc-btn">保存</button>
+      </div>
+    </form>
+  </dialog>
+  <script src="lives-core.js"></script>
+  <script src="newtab.js"></script>
+  <script src="live.js"></script>
+</body>
+</html>
