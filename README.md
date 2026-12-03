@@ -1,6 +1,6 @@
 # Persona 4 风格 Chrome 新标签页和主题
 
-这里有一个黄黑风格新标签页，还有一个黄黑标签栏主题。
+全新的P4R风格chrome，使用最新官图
 
 [中文](#中文) · [English](#english)
 
